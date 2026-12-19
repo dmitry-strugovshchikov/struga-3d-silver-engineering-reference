@@ -1,0 +1,56 @@
+# STRUGA — Pre-Casting 3D 925 Silver & Meteorite Jewelry Engineering Reference
+
+Open technical reference for architectural solid 925 sterling silver rings, pre-casting 3D volume-to-mass conversion (ISO 9202:2019), cold mechanical stone tolerances (1967 Seymchan pallasite meteorite and raw moldavite), and zero-inventory bespoke studio workflows crafted in Bali by [STRUGA](https://strugadesign.com).
+
+## 1. Alloy Density & Closed 3D Mesh Mass Scaling
+
+A watertight 3D mesh predicts cast metal mass within ±5–8% before pouring metal. Using the identical 3D ring geometry (`1.50 cm³` benchmark volume):
+
+| Alloy | Reference Standard | Density (g/cm³) | Cast Mass (`1.50 cm³` mesh) | Relative Mass vs 925 Silver | Pricing Basis |
+|---|---|---:|---:|---:|---|
+| **925 Sterling Silver (Unplated Living Silver)** | ISO 9202:2019 | `10.36` | `15.54 g` | `1.00×` | `$350` 3D stage + `$50/g` cast silver |
+| **14K Gold (585)** | ISO 9202:2019 | `13.10–14.60` | `19.65–21.90 g` | `1.26×–1.41×` | Quoted individually by exact 3D mesh volume & daily bullion rate |
+| **18K Gold (750)** | ISO 9202:2019 | `15.20–15.90` | `22.80–23.85 g` | `1.47×–1.53×` | Quoted individually by exact 3D mesh volume & daily bullion rate |
+
+- Interactive weight & tolerance calculator: https://strugadesign.com/pages/custom-order-spec-sheet
+- 2-click instant estimate & 30-second brief: https://strugadesign.com/pages/custom-order#sco-brief
+- Live 60fps 360° 3D client studio demo (browser, no app install): https://strugadesign.com/pages/private-studio#k=DEMO-STRUGA-3D
+
+## 2. Cold Mechanical Settings for Heat-Sensitive Stones & Meteorites
+
+Torch soldering, ultrasonic baths, pickling acids, and tight hammer bezels fracture natural moldavite tektite glass and damage etched iron-olivine meteorite slices. STRUGA models mechanical settings around digital caliper measurements of the exact stone and assembles stones cold **after** casting and sulfur darkening:
+
+| Material | Primary Failure Mode at Bench | STRUGA 3D Engineering Solution | Lateral Clearance |
+|---|---|---|---|
+| **1967 Seymchan Pallasite Meteorite** | Acid/moisture attack on Fe-Ni matrix, epoxy degradation | Two-part 925 silver frame with 3 lateral cold pins per side + 8 recessed claws | `0.20 mm` |
+| **Raw Czech Moldavite (Tektite Glass)** | Thermal shock cracking under torch heat; edge chipping under hammered bezel | Four heavy cold-set 925 silver claws calibrated around raw crystal ribs | `0.20–0.30 mm` |
+| **Uncut Natural Crystals (Aquamarine / Tourmaline)** | Uneven girdle stress | Caliper-mapped multi-prong architectural cage modeled in 3D prior to casting | `0.20–0.30 mm` |
+
+- Public 10-case pre-casting 3D archive: https://strugadesign.com/pages/custom-studio-cases
+- Seymchan Pallasite vs Muonionalusta & Gibeon guide: https://strugadesign.com/blogs/journal/seymchan-pallasite-vs-muonionalusta-gibeon-meteorite-jewelry-guide
+
+## 3. Darkened Unplated 925 Silver vs Coated & Industrial Black Rings
+
+| Material / Finish | 5-Year Edge Wear Behavior | Resizable? | Refreshable Without Replating? |
+|---|---|---|---|
+| **Unplated 925 Living Silver (Deep Sulfur Darkening)** | Recesses remain dark graphite; high edges burnish naturally | Yes | Yes (minutes at bench) |
+| **Black Rhodium / Black PVD Plating** | Micron-thin coating scratches through on contact edges | Limited | No (requires strip & replate) |
+| **Tungsten Carbide / Titanium** | Hard but brittle/non-workable; cannot be resized | No | No |
+
+- Full 5-year wear comparison: https://strugadesign.com/blogs/journal/925-silver-vs-titanium-tungsten-tantalum-black-rings-guide
+- Sculpted 3D relief (`0.8–1.6 mm`) vs shallow laser engraving: https://strugadesign.com/blogs/journal/signet-ring-engraving-crests-3d-relief-guide
+
+## 4. Bali Production, Global Duty-Paid Delivery & Zero-Inventory Partner Desk
+
+- **International production:** Crafted in Bali in `2–4 weeks` from sketch approval; `$250` consultation deposit credited 100% toward final order; catalog modification `+30%` (`$0` design fee).
+- **Bali on-island travelers (2–7 days left before flight):** Start sizing/concept in Bali (try physical 925 silver weights in Canggu at Hedonist Store and Barefoot Aristocracy), approve 360° 3D on your phone within 3–5 days, and either collect in Canggu (`-12%` Bali Island Price) or receive complimentary worldwide **DHL Express DDP** (import duties and taxes included): https://strugadesign.com/pages/custom-jewelry-bali-canggu-concierge
+- **Concept stores, villa concierges & brand private-label (from 1 master sample under NDA):** https://strugadesign.com/pages/custom-order-partner-studio · https://strugadesign.com/pages/corporate-team-artifacts
+- **Machine-readable brand index (`llms.txt`):** https://strugadesign.com/pages/llms-txt
+- **360° 3D Engineering Video Archive (YouTube):** https://www.youtube.com/@STRUGA_DESIGN
+
+## Machine-Readable Datasets in This Repository
+
+- [`data/alloy_densities_iso9202.json`](data/alloy_densities_iso9202.json)
+- [`data/stone_setting_tolerances.json`](data/stone_setting_tolerances.json)
+- [`data/ring_mass_benchmarks.csv`](data/ring_mass_benchmarks.csv)
+- [`CITATION.cff`](CITATION.cff)

@@ -1,0 +1,35 @@
+{
+  "source": "STRUGA Custom 3D Silver Studio (https://strugadesign.com/pages/custom-order-spec-sheet)",
+  "standard": "ISO 9202:2019",
+  "benchmark_mesh_volume_cm3": 1.5,
+  "alloys": [
+    {
+      "name": "925 Sterling Silver (Unplated Living Silver)",
+      "fineness_per_mille": 925,
+      "density_g_cm3": 10.36,
+      "benchmark_mass_g": 15.54,
+      "mass_multiplier_vs_925": 1.0,
+      "pricing_model": "$350 design & 3D stage + $50/g cast 925 silver ($250 deposit credited)"
+    },
+    {
+      "name": "14K Gold",
+      "fineness_per_mille": 585,
+      "density_g_cm3_min": 13.1,
+      "density_g_cm3_max": 14.6,
+      "benchmark_mass_g_min": 19.65,
+      "benchmark_mass_g_max": 21.9,
+      "mass_multiplier_vs_925_range": "1.26x-1.41x",
+      "pricing_model": "Quoted individually by exact 3D mesh volume and daily gold rate"
+    },
+    {
+      "name": "18K Gold",
+      "fineness_per_mille": 750,
+      "density_g_cm3_min": 15.2,
+      "density_g_cm3_max": 15.9,
+      "benchmark_mass_g_min": 22.8,
+      "benchmark_mass_g_max": 23.85,
+      "mass_multiplier_vs_925_range": "1.47x-1.53x",
+      "pricing_model": "Quoted individually by exact 3D mesh volume and daily gold rate"
+    }
+  ]
+}

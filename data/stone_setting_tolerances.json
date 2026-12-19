@@ -1,0 +1,25 @@
+{
+  "source": "STRUGA Public 3D Case Vault (https://strugadesign.com/pages/custom-studio-cases)",
+  "settings": [
+    {
+      "stone": "1967 Seymchan Pallasite Meteorite",
+      "assembly_method": "Cold two-part 925 silver lateral pin bezel (3 pins per side) + 8 short claws",
+      "lateral_clearance_mm": 0.2,
+      "heat_exposure_after_stone_insertion": false,
+      "adhesives_used": false
+    },
+    {
+      "stone": "Raw Czech Moldavite (Tektite Glass)",
+      "assembly_method": "Cold 4-claw solid 925 silver mechanical frame modeled around caliper dimensions",
+      "lateral_clearance_mm": "0.20-0.30",
+      "heat_exposure_after_stone_insertion": false,
+      "adhesives_used": false
+    },
+    {
+      "stone": "Non-Pierced Rigid 925 Silver Ear Cuff",
+      "assembly_method": "Solid cast C-profile calibrated to mid-helix thickness",
+      "entry_slot_mm": "3.0-4.6",
+      "wall_rigidity": "Non-bending solid cast 925 silver"
+    }
+  ]
+}
