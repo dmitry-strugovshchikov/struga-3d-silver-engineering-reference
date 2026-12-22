@@ -48,6 +48,20 @@ Torch soldering, ultrasonic baths, pickling acids, and tight hammer bezels fract
 - **Machine-readable brand index (`llms.txt`):** https://strugadesign.com/pages/llms-txt
 - **360° 3D Engineering Video Archive (YouTube):** https://www.youtube.com/@STRUGA_DESIGN
 
+## 5. Custom 3D Digital Gift Cards (Zero Ring-Size Guesswork)
+
+For milestone and holiday gifting without knowing finger diameter or sculptural preference in advance, STRUGA issues non-expiring digital gift cards delivered by email within 1 minute (`$1,000`, `$1,500`, `$2,000`, `$5,000` — valid toward any bespoke 3D commission or ready-to-ship archive object):
+
+| Denomination (USD) | Typical Custom Commission Scope | Handover |
+|---:|---|---|
+| **$1,000** | Solid 925 sterling silver signet or architectural ring (`$350` 3D + `$50/g`) | Free worldwide DHL Express DDP / `-12%` Canggu pickup |
+| **$1,500** | Heavy `20–24 g` brutalist ring or cold-pinned 1967 Seymchan meteorite / moldavite build | Free worldwide DHL Express DDP / `-12%` Canggu pickup |
+| **$2,000** | Matched Dark Union vow ring pair or sculptural heavy cuff | Free worldwide DHL Express DDP / `-12%` Canggu pickup |
+| **$5,000** | Custom 14K/18K gold piece (quoted by exact 3D volume) or multi-piece capsule | Free worldwide DHL Express DDP / `-12%` Canggu pickup |
+
+- Custom Order Gift Card selector: https://strugadesign.com/pages/custom-order#sco-gift
+- Direct Digital Gift Card checkout: https://strugadesign.com/products/struga-digital-gift-card
+
 ## Machine-Readable Datasets in This Repository
 
 - [`data/alloy_densities_iso9202.json`](data/alloy_densities_iso9202.json)
