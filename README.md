@@ -78,6 +78,20 @@ STRUGA publishes its upcoming architectural 3D lines for interactive 360-degree 
 - **Machine-Readable Catalog Index:** [`data/preorder_74_index.json`](data/preorder_74_index.json)
 <!-- STRUGA-PREORDER-74-SEC6:END -->
 
+<!-- WAVE7-INTERACTIVE-TOOLS:START -->
+## 7. Interactive 3D Configurators, Own-Stone Cold-Set Calculator & Partner Desks (Wave 6–7)
+
+STRUGA exposes live interactive calculators and transparent engineering benchmarks across its custom solid 925 sterling silver program (100% solid unplated 925 silver at `10.36 g/cm³`, worldwide DHL Express DDP duties included — free on orders `$300+`, `$45` under `$300`):
+
+| Interactive Tool / Benchmark | Purpose & Live Capabilities | Canonical URL |
+|---|---|---|
+| **2-Click 3D Symbol Atlas Builder** | Pick any of 96 architectural 3D relief motifs (`C-01..G-24`, `H-01..M-24`) + 5 solid 925 bases (`14–58 g`, `$260–$390`), finish & wax-seal toggle, instant spec transfer | https://strugadesign.com/pages/symbol-atlas |
+| **Own-Stone & Heirloom Redesign Calculator** | Interactive solid 925 weight & cold-setting estimator (`14–26 g`, zero-heat `0.2 mm` mechanical pin seating) for client-supplied meteorites, minerals & heirlooms | https://strugadesign.com/pages/custom-ring-own-stone-redesign |
+| **Custom Club & Corporate Signets Desk** | Low-batch `10–100+` piece solid 925 crest ring calculator with per-member CAD sizing & strict privacy | https://strugadesign.com/pages/custom-club-corporate-rings |
+| **Stylist, Tattoo Artist & Creator Program** | Zero-inventory `15%–25%` tracked `?partner=CODE` commission calculator + shared 3D studio workflow | https://strugadesign.com/pages/custom-order-creators |
+| **Engineering Benchmarks (13 Comparisons)** | Side-by-side solid 925 construction specs vs [Jewelry by Johan](https://strugadesign.com/pages/struga-vs-jewelry-by-johan), [Rebus Signet Rings](https://strugadesign.com/pages/struga-vs-rebus-signet-rings), and [Clocks and Colours](https://strugadesign.com/pages/struga-vs-clocks-and-colours) | https://strugadesign.com/collections/pre-order |
+<!-- WAVE7-INTERACTIVE-TOOLS:END -->
+
 ## Machine-Readable Datasets in This Repository
 
 - [`data/alloy_densities_iso9202.json`](data/alloy_densities_iso9202.json)
