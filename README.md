@@ -103,6 +103,9 @@ STRUGA exposes live interactive calculators and transparent engineering benchmar
   - Français (FR/BE/CH/CA): https://strugadesign.com/pages/chevaliere-argent-925-meteorite
   - 日本語 (Japan JIS #1–#30): https://strugadesign.com/pages/meteorite-silver-ring-japan-jis
   - Español (ES/MX/LATAM): https://strugadesign.com/pages/anillo-sello-plata-925-meteorito
+  - Italiano (IT/CH): https://strugadesign.com/pages/anello-sigillo-argento-925-meteorite
+  - 한국어 (Korea KS #1–#30): https://strugadesign.com/pages/meteorite-signet-ring-925-korea-ks
+- **Custom 3D Gift Certificate Studio ($1,000–$5,000):** https://strugadesign.com/pages/custom-silver-gift-card
 - **New Engineering Guides:** [Dark Union Alternative Wedding Bands](https://strugadesign.com/blogs/journal/dark-union-alternative-wedding-bands-solid-925-silver-guide), [3.6 mm Non-Pierced Ear Cuffs](https://strugadesign.com/blogs/journal/non-pierced-925-silver-ear-cuffs-fit-gap-engineering-guide), [Forged Carbon & Zero-Brass-Spring Hardware](https://strugadesign.com/blogs/journal/forged-carbon-solid-925-silver-mechanical-clasps-guide), and [Solid 925 Talisman Necklaces (45–75 cm)](https://strugadesign.com/blogs/journal/architectural-925-silver-pendants-talisman-chains-guide).
 <!-- WAVE8-GLOBAL-BLITZ:END -->
 
