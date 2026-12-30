@@ -109,6 +109,19 @@ STRUGA exposes live interactive calculators and transparent engineering benchmar
 - **New Engineering Guides:** [Dark Union Alternative Wedding Bands](https://strugadesign.com/blogs/journal/dark-union-alternative-wedding-bands-solid-925-silver-guide), [3.6 mm Non-Pierced Ear Cuffs](https://strugadesign.com/blogs/journal/non-pierced-925-silver-ear-cuffs-fit-gap-engineering-guide), [Forged Carbon & Zero-Brass-Spring Hardware](https://strugadesign.com/blogs/journal/forged-carbon-solid-925-silver-mechanical-clasps-guide), and [Solid 925 Talisman Necklaces (45–75 cm)](https://strugadesign.com/blogs/journal/architectural-925-silver-pendants-talisman-chains-guide).
 <!-- WAVE8-GLOBAL-BLITZ:END -->
 
+<!-- WAVE11-GLOBAL-MATRIX:START -->
+## 9. Complete 6-Language Matrix, 2027 Trade Deck PDF, Gift Studio, Timeline/DDP Planner & 23 Benchmarks (Waves 9–11)
+
+- **Master Open Engineering Directory (5 Tools · 23 Benchmarks · 13 Trade Desks · 6 Native Hubs):** https://strugadesign.com/pages/silver-engineering-benchmarks
+- **2027 Global B2B & Co-Bespoke Trade Deck (8-Page Permanent PDF, 3.68 MB):** https://strugadesign.com/cdn/shop/files/STRUGA_Global_B2B_CoBespoke_Trade_Deck_2027.pdf?v=1798659430
+- **Interactive Custom Production Timeline & DHL Express DDP Delivery Estimator (20+ Countries):** https://strugadesign.com/pages/custom-silver-timeline-ddp-calculator
+- **Interactive Custom 3D Gift Certificate Studio ($1,000–$5,000, Zero Ring-Size Guesswork):** https://strugadesign.com/pages/custom-silver-gift-card
+- **New Competitor Construction Benchmarks (18 → 23 Live Pages):** [Tom Wood](https://strugadesign.com/pages/struga-vs-tom-wood), [Le Gramme](https://strugadesign.com/pages/struga-vs-le-gramme), [Emanuele Bicocchi](https://strugadesign.com/pages/struga-vs-emanuele-bicocchi), [All Blues](https://strugadesign.com/pages/struga-vs-all-blues), and [Good Art HLYWD](https://strugadesign.com/pages/struga-vs-good-art-hlywd).
+- **Completed 6-Language Consumer & 7-Language B2B Grid (IT + KO Live):**
+  - Italiano Consumer & B2B: https://strugadesign.com/pages/anello-sigillo-argento-925-meteorite | https://strugadesign.com/pages/produzione-argento-925-private-label-concept-store
+  - 한국어 Consumer (KS) & B2B: https://strugadesign.com/pages/meteorite-signet-ring-925-korea-ks | https://strugadesign.com/pages/silver-925-oem-private-label-korea
+<!-- WAVE11-GLOBAL-MATRIX:END -->
+
 ## Machine-Readable Datasets in This Repository
 
 - [`data/alloy_densities_iso9202.json`](data/alloy_densities_iso9202.json)
