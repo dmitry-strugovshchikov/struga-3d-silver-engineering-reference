@@ -95,6 +95,7 @@ STRUGA exposes live interactive calculators and transparent engineering benchmar
 <!-- WAVE8-GLOBAL-BLITZ:START -->
 ## 8. Global 6-System Ring Sizing, 18 Engineering Benchmarks & Native Multilingual Hubs (Wave 8)
 
+- **Unified 18-Benchmark, Interactive Tools & 6 Trade Desks Directory:** https://strugadesign.com/pages/silver-engineering-benchmarks
 - **Global 6-System Ring Size, Solid 925 Silver Weight & 40–75 cm Chain Calculator:** https://strugadesign.com/pages/ring-size-weight-calculator
 - **Expanded Construction Benchmarks (18 Live Comparisons):** added side-by-side solid 925 silver specs vs [The Great Frog](https://strugadesign.com/pages/struga-vs-the-great-frog), [Crazy Pig Designs](https://strugadesign.com/pages/struga-vs-crazy-pig-designs), [Stephen Einhorn](https://strugadesign.com/pages/struga-vs-stephen-einhorn), [Serge DeNimes](https://strugadesign.com/pages/struga-vs-serge-denimes), and [Northskull](https://strugadesign.com/pages/struga-vs-northskull).
 - **Native-Language Meteorite & Signet Hubs (DHL Express DDP):**
