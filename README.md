@@ -62,6 +62,22 @@ For milestone and holiday gifting without knowing finger diameter or sculptural 
 - Custom Order Gift Card selector: https://strugadesign.com/pages/custom-order#sco-gift
 - Direct Digital Gift Card checkout: https://strugadesign.com/products/struga-digital-gift-card
 
+<!-- STRUGA-PREORDER-74-SEC6:START -->
+## 6. Upcoming 3D Collections · Early Pre-Order (74 Solid 925 Silver Models & 96-Symbol Atlas)
+
+STRUGA publishes its upcoming architectural 3D lines for interactive 360-degree inspection and Cast #1 pre-order in 100% solid unplated 925 sterling silver (zero rhodium plating, zero hollow cores, worldwide DHL Express DDP delivery with duties included — free on orders `$300+`, `$45` under `$300`, or `-12%` Canggu workshop pickup):
+
+| Upcoming 3D Collection | Models | Key Engineering Specs | Live 360° Collection | Live 3D Overview Hub |
+|---|---:|---|---|---|
+| **STRUGA Gothic** (Cathedral + Industrial) | **32** | Split Cathedral lancets, 90° brutalist volutes, 10 mm pinned box-clasp bracelets, concealed 3-knuckle clicker hoops, 40–75 cm lug-free 56 mm Toggle V4 Thorn chains | https://strugadesign.com/collections/gothic | https://strugadesign.com/pages/gothic-jewelry |
+| **Signets, Heraldry & Pinky** | **26** | Solid counterweighted lower shank (`2.7–3.0 mm`), `1.60 mm` reverse-carved working hot-wax intaglios, `1.50 mm` 3D biometric fingerprints, `9–14 g` pinky signets, 4-part 90° solid cufflinks | https://strugadesign.com/collections/signets | https://strugadesign.com/pages/signet-rings |
+| **Meteorite & Rare Minerals** | **16** | Strictly flat cold-set 1967 Seymchan etched Widmanstatten iron meteorite, raw Czech moldavite (zero drilling/heating), 1947 Sikhote-Alin regmaglypt fragments, matched one-slab wedding pairs | https://strugadesign.com/collections/meteorite | https://strugadesign.com/pages/meteorite-moldavite-jewelry |
+| **All Upcoming Pre-Order** | **74** | Unified 360° storefront catalog with exact CAD 925 silver gram masses across sizes | https://strugadesign.com/collections/pre-order | https://strugadesign.com/pages/symbol-atlas |
+
+- **Open 3D Symbol Atlas (96 Motifs):** 48 Cathedral/Industrial Gothic symbols + 48 Heraldry/Signet motifs available for custom swapping before casting: https://strugadesign.com/pages/symbol-atlas
+- **Machine-Readable Catalog Index:** [`data/preorder_74_index.json`](data/preorder_74_index.json)
+<!-- STRUGA-PREORDER-74-SEC6:END -->
+
 ## Machine-Readable Datasets in This Repository
 
 - [`data/alloy_densities_iso9202.json`](data/alloy_densities_iso9202.json)

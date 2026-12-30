@@ -1,0 +1,33 @@
+{
+  "updated_at": "2026-12-30T13:12:19.229332+00:00",
+  "alloy": "100% Solid Unplated 925 Sterling Silver (density 10.36 g/cm3)",
+  "shipping_international": "Worldwide DHL Express DDP (duties included): free on orders $300+, $45 under $300; or -12% Canggu Bali workshop pickup",
+  "total_upcoming_models": 74,
+  "symbol_atlas_motifs": 96,
+  "collections": [
+    {
+      "slug": "pre-order",
+      "count": 74,
+      "url": "https://strugadesign.com/collections/pre-order"
+    },
+    {
+      "slug": "gothic",
+      "count": 32,
+      "url": "https://strugadesign.com/collections/gothic",
+      "hub": "https://strugadesign.com/pages/gothic-jewelry"
+    },
+    {
+      "slug": "signets",
+      "count": 26,
+      "url": "https://strugadesign.com/collections/signets",
+      "hub": "https://strugadesign.com/pages/signet-rings"
+    },
+    {
+      "slug": "meteorite",
+      "count": 16,
+      "url": "https://strugadesign.com/collections/meteorite",
+      "hub": "https://strugadesign.com/pages/meteorite-moldavite-jewelry"
+    }
+  ],
+  "symbol_atlas_url": "https://strugadesign.com/pages/symbol-atlas"
+}
