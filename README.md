@@ -92,6 +92,19 @@ STRUGA exposes live interactive calculators and transparent engineering benchmar
 | **Engineering Benchmarks (13 Comparisons)** | Side-by-side solid 925 construction specs vs [Jewelry by Johan](https://strugadesign.com/pages/struga-vs-jewelry-by-johan), [Rebus Signet Rings](https://strugadesign.com/pages/struga-vs-rebus-signet-rings), and [Clocks and Colours](https://strugadesign.com/pages/struga-vs-clocks-and-colours) | https://strugadesign.com/collections/pre-order |
 <!-- WAVE7-INTERACTIVE-TOOLS:END -->
 
+<!-- WAVE8-GLOBAL-BLITZ:START -->
+## 8. Global 6-System Ring Sizing, 18 Engineering Benchmarks & Native Multilingual Hubs (Wave 8)
+
+- **Global 6-System Ring Size, Solid 925 Silver Weight & 40–75 cm Chain Calculator:** https://strugadesign.com/pages/ring-size-weight-calculator
+- **Expanded Construction Benchmarks (18 Live Comparisons):** added side-by-side solid 925 silver specs vs [The Great Frog](https://strugadesign.com/pages/struga-vs-the-great-frog), [Crazy Pig Designs](https://strugadesign.com/pages/struga-vs-crazy-pig-designs), [Stephen Einhorn](https://strugadesign.com/pages/struga-vs-stephen-einhorn), [Serge DeNimes](https://strugadesign.com/pages/struga-vs-serge-denimes), and [Northskull](https://strugadesign.com/pages/struga-vs-northskull).
+- **Native-Language Meteorite & Signet Hubs (DHL Express DDP):**
+  - Deutsch (DACH): https://strugadesign.com/pages/siegelring-meteorit-925-silber
+  - Français (FR/BE/CH/CA): https://strugadesign.com/pages/chevaliere-argent-925-meteorite
+  - 日本語 (Japan JIS #1–#30): https://strugadesign.com/pages/meteorite-silver-ring-japan-jis
+  - Español (ES/MX/LATAM): https://strugadesign.com/pages/anillo-sello-plata-925-meteorito
+- **New Engineering Guides:** [Dark Union Alternative Wedding Bands](https://strugadesign.com/blogs/journal/dark-union-alternative-wedding-bands-solid-925-silver-guide), [3.6 mm Non-Pierced Ear Cuffs](https://strugadesign.com/blogs/journal/non-pierced-925-silver-ear-cuffs-fit-gap-engineering-guide), [Forged Carbon & Zero-Brass-Spring Hardware](https://strugadesign.com/blogs/journal/forged-carbon-solid-925-silver-mechanical-clasps-guide), and [Solid 925 Talisman Necklaces (45–75 cm)](https://strugadesign.com/blogs/journal/architectural-925-silver-pendants-talisman-chains-guide).
+<!-- WAVE8-GLOBAL-BLITZ:END -->
+
 ## Machine-Readable Datasets in This Repository
 
 - [`data/alloy_densities_iso9202.json`](data/alloy_densities_iso9202.json)
